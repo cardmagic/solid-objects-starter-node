@@ -1,0 +1,18 @@
+{
+  "name": "solid-objects-starter-node",
+  "version": "1.0.0",
+  "description": "A Node.js app with one actor per ticket: two buyers race for one seat, and the hold and its expiry commit together.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.4.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "work": "node work.mjs",
+    "test": "node test/ticket-hold.test.mjs"
+  },
+  "dependencies": {
+    "solid-objects": "^1.1.0"
+  },
+  "license": "MIT"
+}
