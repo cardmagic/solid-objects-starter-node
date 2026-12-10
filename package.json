@@ -12,7 +12,7 @@
     "test": "node test/ticket-hold.test.mjs"
   },
   "dependencies": {
-    "solid-objects": "^1.1.0"
+    "solid-objects": "^1.2.2"
   },
   "license": "MIT"
 }
